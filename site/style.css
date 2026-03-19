@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Arial;
+
+    /* الصورة كخلفية */
+    background: url("eid.jpg") no-repeat center center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+}
+
+.text {
+    background: rgba(0,0,0,0.5);
+    padding: 30px 50px;
+    border-radius: 15px;
+    color: white;
+}
+
+h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+p {
+    font-size: 25px;
+    color: yellow;
+    margin-top: 10px;
+}
